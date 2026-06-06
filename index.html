@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>para o gabrielzinho ❤️</title>
+
+    <style>
+        body {
+            background: linear-gradient(135deg, #ffd6e7, #e7d4ff);
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 100px;
+            overflow: hidden;
+        }
+
+        h1 {
+            color: #ff3b8d;
+            font-size: 40px;
+        }
+
+        p {
+            font-size: 22px;
+            color: #555;
+        }
+
+        button {
+            font-size: 22px;
+            padding: 12px 25px;
+            margin: 15px;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+        }
+
+        #sim {
+            background-color: #ff69b4;
+            color: white;
+        }
+
+        #nao {
+            background-color: #888;
+            color: white;
+            position: relative;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>💖 biel 💖</h1>
+
+<p>quer namorar comigo? 🥺💕</p>
+
+<button id="sim" onclick="aceitou()">SIM 💖</button>
+<button id="nao">NÃO 😈</button>
+
+<script>
+function aceitou() {
+    document.body.innerHTML =
+    "<h1>🎉 EU TE AMO MUITO BIEL ❤️ 🎉</h1><p>Você me faz muito feliz! 💕</p>";
+}
+
+const nao = document.getElementById("nao");
+
+nao.addEventListener("mouseover", function() {
+    nao.style.position = "absolute";
+    nao.style.left = Math.random() * (window.innerWidth - 150) + "px";
+    nao.style.top = Math.random() * (window.innerHeight - 100) + "px";
+});
+</script>
+
+</body>
+</html>
